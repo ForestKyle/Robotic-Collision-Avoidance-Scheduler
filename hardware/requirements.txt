@@ -1,0 +1,28 @@
+# GUI
+# PyQt5>=5.15.0
+
+# Camera/Vision
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+numpy>=1.20.0
+
+# Deep Learning
+# tflite-runtime>=2.14.0
+# Fallback if tflite-runtime not available:
+# tensorflow>=2.14.0
+# onnxruntime>=1.15.0
+
+# System utilities
+psutil>=5.8.0
+
+# TUI (Text User Interface)
+rich>=13.0.0
+textual>=0.80.0
+textual-image[textual]>=0.5.0
+libsixel-python>=0.5.0
+Pillow>=9.0.0
+
+# Hardware (Raspberry Pi)
+RPi.GPIO>=0.7.0
+smbus2>=0.4.0
+picamera2>=0.3.0
